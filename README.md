@@ -139,7 +139,7 @@ Testing followed the **Agile Scrum methodology**, structured around:
 
 ## 🧾 How to Use
 1. Import `postman/Contact_List_App.postman_collection.json` into Postman.  
-2. Configure required **environment variables** (Base URL, Tokens, IDs).  
+2. Configure required **environment variables** (Base URL, Tokens, IDs). The "Create Environment" requests expect your own Postman API key in a `postman_api_key` variable.  
 3. Execute tests manually or via the **Collection Runner**.  
 4. Monitor test execution through the **Postman Console**.  
 5. Record defects and observations in the **Bug Report** file.  
